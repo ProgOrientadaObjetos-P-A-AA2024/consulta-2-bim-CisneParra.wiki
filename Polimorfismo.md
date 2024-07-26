@@ -12,7 +12,7 @@ class Gato(Animal):
 def imprimir_sonido(animal):
     print(animal.hacer_sonido())
 
-# Uso
+#Uso
 perro = Perro()
 gato = Gato()
 
