@@ -13,6 +13,7 @@ def imprimir_sonido(animal):
     print(animal.hacer_sonido())
 
 #Uso
+
 perro = Perro()
 gato = Gato()
 
